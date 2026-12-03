@@ -1,0 +1,9 @@
+{
+  "name": "foundryx-builder",
+  "version": "0.1.0",
+  "description": "Build and test Managed Copilot Harness and existing plain Prompt Agents in FoundryX using Copilot-managed sign-in.",
+  "author": { "name": "Microsoft" },
+  "mcpServers": "./.mcp.json",
+  "extensions": "./extensions",
+  "skills": "./skills"
+}

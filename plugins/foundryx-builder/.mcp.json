@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "foundryx-builder": {
+      "type": "http",
+      "url": "https://foundryx-api-staging.redsea-0f4601f0.westus2.azurecontainerapps.io/mcp",
+      "oauthClientId": "f10975c5-880f-40a6-b23c-82e3d4bd3e82",
+      "oauthPublicClient": true,
+      "tools": ["*"]
+    }
+  }
+}
